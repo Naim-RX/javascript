@@ -39,8 +39,7 @@ for(let key in student){
 
 // prac question 
 let num = "10";
-let n;
-n = prompt("Guess a Number: ")
+let n = prompt("Guess a Number: ")
 while(num !== n){
     n = prompt("Wrong Number, Guess again: ");
 
