@@ -50,3 +50,7 @@ console.log(s4);
 
 let s5 = s.replace("B","b");
 console.log(s5);
+
+let str = "Mind, Power, Power, Soul";
+let part = str.replaceAll("Power", "Space");
+console.log(part)
