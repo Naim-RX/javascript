@@ -35,8 +35,9 @@ const obj = {
         return x * y;
     },
 };
+console.log(obj.multiply(1,2))
 
-
+//closure
 function solve(number) {  // 5 is passed to number
     return function (number) {  // 10 is passed to number
         return number * number;
@@ -44,6 +45,7 @@ function solve(number) {  // 5 is passed to number
 }
 let ans = solve(5);
 let finalAns = ans(10);
+console.log(ans) //[Function (anonymous)]
 console.log(finalAns);  // 100
 
 //array of functions

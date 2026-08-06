@@ -52,7 +52,7 @@ console.log(item.slice(1,3));
 item.splice(1,2); // delete item
 console.log(item);
 
-item.splice(1,0,"tomato");
+item.splice(1,0,"tomato"); // Addes element on 2nd position
 console.log(item);
 
 // reverse

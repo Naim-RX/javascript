@@ -41,15 +41,28 @@ for(const [key,value] of country){
 }
 
 //  Filter
+array.filter((element, index, array) => {
+    return condition;
+});
 let newA = arr.filter((val) =>{
     return val % 2 == 0;
 }) 
 console.log(newA);
 
 // Reduce
+array.reduce((accumulator, currentValue) => {
+    return updatedAccumulator;
+}, initialValue);
 const r = arr.reduce((res,curr) => {
     return res+curr;
-})
+},0)
 console.log(r);
+//Count occurrences
+const fruits = ["apple", "banana", "apple", "orange", "banana", "apple"];
 
+const count = fruits.reduce((acc, fruit) => {
+    acc[fruit] = (acc[fruit] || 0) + 1;
+    return acc;
+}, {});
 
+console.log(count);
