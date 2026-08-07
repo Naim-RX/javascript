@@ -51,3 +51,11 @@ const res = Object.entries(student).reduce((acc, [key, value]) => {
     return acc;
 }, {});
 console.log(res);
+
+//Combining them
+let employees = [10000,2000,7000,8000]
+const total = employees
+    .filter(emp => emp >= 7000)
+    .reduce((sum, emp) => sum + emp, 0);
+
+console.log(total);
